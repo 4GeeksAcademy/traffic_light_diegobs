@@ -1,11 +1,97 @@
-/* 
+.everythingContainer {
+    margin-left: 50px;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+button {
+    margin: 5px;
+}
 
-*/
+.trafficLight {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    width: 250px;
+    height: 100%;
+    border-radius: 50px;
+}
+
+.buttonsContainer {
+    margin-top: 110px;
+    width: 180px;
+    height: 400px;
+}
+
+.firstLight {
+    background-color: darkred;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    width: 225px;
+    height: 200px;
+    border-radius: 100%;
+}
+
+.firstLight.on {
+    background-color: red;
+    box-shadow: 0px 0px 40px 50px rgba(255, 0, 0, 0.808);
+    -webkit-box-shadow: 0px 0px 40px 50px rgba(255, 0, 0, 0.808);
+    -moz-box-shadow: 0px 0px 40px 50px rgba(255, 0, 0, 0.808);
+}
+
+.secondLight {
+    background-color: darkgoldenrod;
+    margin-bottom: 25px;
+    width: 225px;
+    height: 200px;
+    border-radius: 100%;
+}
+
+.secondLight.on {
+    background-color: yellow;
+    box-shadow: 0px 0px 40px 50px rgba(255, 255, 0, 0.795);
+    -webkit-box-shadow: 0px 0px 40px 50px rgba(255, 255, 0, 0.795);
+    -moz-box-shadow: 0px 0px 40px 50px rgba(255, 255, 0, 0.795);
+}
+
+.thirdLight {
+    background-color: green;
+    margin-bottom: 25px;
+    width: 225px;
+    height: 200px;
+    border-radius: 100%;
+}
+
+.thirdLight.on {
+    background-image: url(src/img/rungreen.gif);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    box-shadow: 0px 0px 40px 50px rgba(35, 240, 15, 0.9);
+    -webkit-box-shadow: 0px 0px 40px 50px rgba(35, 240, 15, 0.9);
+    -moz-box-shadow: 0px 0px 40px 50px rgba(35, 240, 15, 0.9);
+}
+
+.fourthLight {
+    background-color: purple;
+    margin-bottom: 25px;
+    width: 225px;
+    height: 200px;
+    border-radius: 100%;
+}
+
+.fourthLight.on {
+    background-color: rgb(255, 0, 255);
+    margin-bottom: 25px;
+    width: 225px;
+    height: 200px;
+    border-radius: 100%;
+    box-shadow: 0px 0px 40px 50px rgba(255, 0, 255, 0.644);
+    ;
+    -webkit-box-shadow: 0px 0px 40px 50px rgba(255, 0, 255, 0.644);
+    ;
+    -moz-box-shadow: 0px 0px 40px 50px rgba(255, 0, 255, 0.644);
+    ;
+}
+
+.buttonAdd {
+    margin-left: -200px;
+}

@@ -9,10 +9,12 @@ import "bootstrap"
 import '../styles/index.css'
 
 // components
-import Home from './components/Home';
+import ControlLightStates from './components/ControlLightStates';
+import Lights from './components/Lights';
+import AddLight from './components/Lights';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <Home/>
+    <ControlLightStates />
   </React.StrictMode>,
 )
